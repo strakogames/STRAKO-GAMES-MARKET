@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090b10">
+<title>STRAKO GAMES — Digital Game Store</title>
+<style>
+:root{--bg:#090b10;--panel:#11151e;--panel2:#171d29;--line:#252d3b;--muted:#98a3b5;--text:#f5f7fb;--red:#ed263b;--red2:#ff5262;--gold:#f6c453;--green:#4ade80}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#35121c 0,transparent 35%),var(--bg);color:var(--text);font-family:Inter,Segoe UI,Arial,sans-serif}button,input,select{font:inherit}button{cursor:pointer}.topbar{height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 5%;border-bottom:1px solid #ffffff12;background:#090b10eF;position:sticky;top:0;z-index:20;backdrop-filter:blur(16px)}.brand{display:flex;align-items:center;gap:12px;font-weight:950;letter-spacing:2px}.brandmark{width:38px;height:38px;background:linear-gradient(135deg,var(--red),#7c1022);display:grid;place-items:center;border-radius:11px;font-weight:1000;box-shadow:0 6px 25px #ed263b55}.brand small{display:block;color:#8791a2;font-size:9px;letter-spacing:4px;margin-top:3px}.nav{display:flex;gap:25px;align-items:center}.nav a{color:#b6bfce;text-decoration:none;font-size:13px}.nav a:hover{color:white}.nav-actions{display:flex;gap:9px}.btn{border:1px solid var(--line);background:#171c27;color:white;border-radius:9px;padding:11px 15px;font-weight:750;font-size:12px}.btn:hover{border-color:#69758a;background:#202838}.btn.red{background:var(--red);border-color:var(--red);box-shadow:0 5px 20px #ed263b33}.btn.red:hover{background:var(--red2)}.hero{margin:28px auto 0;width:90%;max-width:1450px;min-height:390px;border:1px solid #ffffff18;border-radius:22px;overflow:hidden;position:relative;background:linear-gradient(90deg,#090b10 2%,#090b10ed 37%,#090b1066 72%,#090b1040),url('https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1800&q=85') center/cover}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#090b10 0,transparent 45%);pointer-events:none}.hero-content{position:relative;z-index:1;padding:65px 6%;max-width:650px}.eyebrow{color:#ff6675;font-size:11px;font-weight:900;letter-spacing:3px}.hero h1{font-size:clamp(38px,6vw,68px);line-height:.99;margin:18px 0 15px;font-weight:1000;letter-spacing:-2px}.hero h1 span{color:var(--red)}.hero p{color:#c0c8d5;line-height:1.7;max-width:490px;font-size:14px}.hero-buttons{display:flex;gap:10px;margin-top:25px;flex-wrap:wrap}.stats{display:flex;gap:30px;margin-top:35px}.stat strong{font-size:20px;display:block}.stat span{color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:1px}.wrap{width:90%;max-width:1450px;margin:35px auto}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:18px}.section-head h2{font-size:23px;margin:0 0 6px}.section-head p{margin:0;color:var(--muted);font-size:12px}.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}.search{flex:1;min-width:210px;background:var(--panel);border:1px solid var(--line);color:white;padding:13px 15px;border-radius:10px;outline:none}.search:focus,select:focus{border-color:var(--red)}select{background:var(--panel);border:1px solid var(--line);color:#e9edf5;border-radius:10px;padding:12px;min-width:145px;outline:none}.chips{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 23px}.chip{padding:9px 14px;border:1px solid var(--line);border-radius:30px;background:#11151e;color:#aeb8c8;font-size:11px;font-weight:800}.chip.active,.chip:hover{background:var(--red);border-color:var(--red);color:white}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:17px}.game{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.22s;min-width:0}.game:hover{transform:translateY(-4px);border-color:#6b3540;box-shadow:0 12px 35px #0007}.cover{height:178px;position:relative;background:#202735 center/cover no-repeat}.cover:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#11151e)}.tag{position:absolute;z-index:1;top:12px;left:12px;padding:6px 9px;background:#ed263b;color:white;border-radius:5px;font-size:9px;font-weight:950;letter-spacing:.6px}.tag.gold{background:var(--gold);color:#17120a}.heart{position:absolute;z-index:2;right:10px;top:10px;width:32px;height:32px;border-radius:50%;background:#090b10c9;border:1px solid #ffffff30;color:white;font-size:17px}.heart.saved{color:#ff5367}.game-info{padding:14px}.game-meta{display:flex;justify-content:space-between;gap:8px;color:#8e9aac;font-size:10px;text-transform:uppercase;letter-spacing:.6px}.game h3{font-size:16px;margin:9px 0 7px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.desc{color:#98a3b5;font-size:11px;line-height:1.5;height:33px;overflow:hidden}.game-bottom{display:flex;align-items:center;justify-content:space-between;margin-top:15px}.price{font-weight:950;font-size:15px}.price.free{color:var(--green)}.price del{font-size:10px;color:#748093;margin-right:5px}.smallbtn{padding:8px 11px;font-size:10px}.empty{grid-column:1/-1;border:1px dashed #394354;border-radius:14px;padding:45px;text-align:center;color:var(--muted)}.banner{margin:45px 0;background:linear-gradient(110deg,#32101a,#151923 65%);border:1px solid #682532;border-radius:17px;padding:28px 32px;display:flex;justify-content:space-between;align-items:center;gap:20px}.banner h2{margin:0 0 7px}.banner p{margin:0;color:#b7c0cf;font-size:12px}.footer{border-top:1px solid var(--line);padding:30px 5%;color:#7f8a9c;font-size:11px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer b{color:white;letter-spacing:2px}.modal{position:fixed;inset:0;background:#000c;z-index:50;display:none;place-items:center;padding:18px}.modal.open{display:grid}.modal-box{width:min(650px,100%);background:#111722;border:1px solid #394354;border-radius:17px;overflow:hidden;max-height:90vh;overflow-y:auto}.modal-img{height:230px;background:#202735 center/cover}.modal-body{padding:22px}.modal-body h2{margin:7px 0}.modal-body p{color:#aab5c5;line-height:1.6;font-size:13px}.modal-row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:20px}.close{float:right}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#202a39;border:1px solid #526078;color:white;padding:12px 18px;border-radius:10px;z-index:80;display:none;font-size:12px;box-shadow:0 8px 30px #0009}.toast.show{display:block}.subhead{display:flex;gap:8px;align-items:center;color:var(--muted);font-size:11px;margin-top:5px}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.nav{gap:13px}}@media(max-width:700px){.topbar{padding:0 4%;height:64px}.nav{display:none}.hero{width:92%;min-height:390px}.hero-content{padding:48px 7%}.wrap{width:92%}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.cover{height:140px}.game-info{padding:11px}.game h3{font-size:14px}.banner{padding:22px;display:block}.banner .btn{margin-top:15px}.stats{gap:17px}.stat strong{font-size:17px}}@media(max-width:420px){.grid{grid-template-columns:1fr 1fr}.cover{height:115px}.game h3{font-size:12px}.desc{font-size:10px}.game-bottom{align-items:flex-start;flex-direction:column}.smallbtn{width:100%}.nav-actions .btn:first-child{display:none}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><div class="brandmark">S</div><div>STRAKO GAMES<small>DIGITAL GAME STORE</small></div></div>
+  <nav class="nav"><a href="#store">Store</a><a href="#categories">Categories</a><a href="#deals">Special offers</a><a href="#footer">About</a></nav>
+  <div class="nav-actions"><button class="btn" onclick="showWishlist()">♡ Wishlist <span id="wishCount">0</span></button><button class="btn red" onclick="document.getElementById('store').scrollIntoView()">Explore games</button></div>
+</header>
+<section class="hero">
+ <div class="hero-content">
+  <div class="eyebrow">WELCOME TO THE NEXT LEVEL</div>
+  <h1>PLAY MORE.<br><span>LIVE MORE.</span></h1>
+  <p>One upcoming release. One big adventure. GRAND THEFT ADVENTURE II arrives on 12 December 2026.</p>
+  <div class="hero-buttons"><button class="btn red" onclick="document.getElementById('store').scrollIntoView()">Explore the store →</button><button class="btn" onclick="showCategory('Coming Soon')">Upcoming releases</button></div>
+  <div class="stats"><div class="stat"><strong id="gameCount">1</strong><span>Upcoming game</span></div><div class="stat"><strong>12 DEC</strong><span>Release date</span></div><div class="stat"><strong>2026</strong><span>Launch year</span></div></div>
+ </div>
+</section>
+<main class="wrap" id="store">
+ <div class="section-head"><div><h2>Explore the store</h2><p>Find your next favourite game.</p></div><div class="subhead">✦ STRAKO PICKS</div></div>
+ <div class="toolbar"><input class="search" id="search" placeholder="Search games, genres..." oninput="renderGames()"><select id="sort" onchange="renderGames()"><option value="featured">Featured</option><option value="az">Name: A to Z</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select><select id="platform" onchange="renderGames()"><option value="all">All platforms</option><option>PC</option></select></div>
+ <div class="chips" id="categories"></div>
+ <div class="grid" id="gameGrid"></div>
+ <section class="banner" id="deals"><div><div class="eyebrow">YOUR NEXT ADVENTURE STARTS HERE</div><h2>GRAND THEFT ADVENTURE II</h2><p>Official release date: 12 December 2026. Coming soon to STRAKO GAMES.</p></div><button class="btn red" onclick="document.getElementById('store').scrollIntoView()">Browse all games →</button></section>
+</main>
+<footer class="footer" id="footer"><div><b>STRAKO GAMES</b><br><br>Play beyond limits.</div><div>© <span id="year"></span> STRAKO GAMES. All rights reserved.<br>Independent digital game marketplace concept.</div></footer>
+<div class="modal" id="gameModal" onclick="if(event.target===this)closeModal()"><div class="modal-box"><div class="modal-img" id="modalImg"></div><div class="modal-body"><button class="btn close" onclick="closeModal()">✕ Close</button><div class="eyebrow" id="modalGenre"></div><h2 id="modalTitle"></h2><p id="modalDesc"></p><div class="modal-row"><strong class="price" id="modalPrice"></strong><a class="btn red" id="modalAction" href="#" target="_blank" rel="noopener">Get game ↗</a></div></div></div></div>
+<div class="toast" id="toast"></div>
+<script>
+/* ==========================================================
+   STRAKO GAMES — ADD / EDIT YOUR GAMES HERE
+   Copy one game object, change its details, and save index.html.
+   image = cover image URL | link = download / game page URL
+   price = number (0 means FREE) | status = Featured / New / Coming Soon / Sale
+   categories: Action, Adventure, Open World, Racing, Sports,
+   Simulation, Strategy, Horror, RPG, Indie, Multiplayer
+   ========================================================== */
+const GAMES = [
+ {
+  id:"gta2",
+  name:"GRAND THEFT ADVENTURE II",
+  genre:"Open World",
+  platform:"PC",
+  price:0,
+  status:"Coming Soon",
+  rating:"Coming soon",
+  releaseDate:"2026-12-12T00:00:00+01:00",
+  description:"The next STRAKO GAMES open-world adventure. A new world is coming. Get ready for the launch on 12 December 2026.",
+  image:"https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1200&q=85",
+  link:"#"
+ }
+];
+const categories=["All","Open World","Coming Soon"];
+let activeCategory="All",wishlist=JSON.parse(localStorage.getItem("strako_wishlist")||"[]"),modalGame=null;
+const $=id=>document.getElementById(id);
+function money(n){return n===0?"FREE":"$"+Number(n).toFixed(2)}
+function safe(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function buildCategories(){$("categories").innerHTML=categories.map(c=>`<button class="chip ${activeCategory===c?"active":""}" onclick="showCategory('${c}')">${c}</button>`).join("")}
+function showCategory(c){activeCategory=c;buildCategories();renderGames()}
+function renderGames(){
+ let q=$("search").value.toLowerCase(),p=$("platform").value,s=$("sort").value;
+ let list=GAMES.filter(g=>(activeCategory==="All"||(activeCategory==="Coming Soon"?g.status==="Coming Soon":g.genre===activeCategory))&&(!q||(g.name+" "+g.genre+" "+g.description).toLowerCase().includes(q))&&(p==="all"||g.platform===p));
+ if(s==="az")list.sort((a,b)=>a.name.localeCompare(b.name));if(s==="low")list.sort((a,b)=>a.price-b.price);if(s==="high")list.sort((a,b)=>b.price-a.price);
+ $("gameCount").textContent=GAMES.length;$("wishCount").textContent=wishlist.length;
+ $("gameGrid").innerHTML=list.length?list.map(g=>`<article class="game"><div class="cover" style="background-image:url('${safe(g.image)}')"><span class="tag ${g.status==="Sale"?"gold":""}">${safe(g.status||"GAME")}</span><button class="heart ${wishlist.includes(g.id)?"saved":""}" title="Wishlist" onclick="toggleWish('${safe(g.id)}')">${wishlist.includes(g.id)?"♥":"♡"}</button></div><div class="game-info"><div class="game-meta"><span>${safe(g.genre)}</span><span>${safe(g.platform)}</span></div><h3 title="${safe(g.name)}">${safe(g.name)}</h3><div class="desc">${safe(g.description)}</div><div class="subhead">📅 Release: ${g.releaseDate?new Date(g.releaseDate).toLocaleDateString("en-GB",{day:"2-digit",month:"long",year:"numeric"}):"TBA"}</div><div class="game-bottom"><div class="price ${g.price===0?"free":""}">${money(g.price)}</div><button class="btn smallbtn" onclick="openGame('${safe(g.id)}')">View details</button></div></div></article>`).join(""):`<div class="empty"><h3>No games found</h3><p>Try another search or category.</p><button class="btn" onclick="resetFilters()">Reset filters</button></div>`;
+}
+function resetFilters(){$("search").value="";$("platform").value="all";showCategory("All")}
+function toggleWish(id){wishlist=wishlist.includes(id)?wishlist.filter(x=>x!==id):[...wishlist,id];localStorage.setItem("strako_wishlist",JSON.stringify(wishlist));renderGames();toast(wishlist.includes(id)?"Added to wishlist":"Removed from wishlist")}
+function showWishlist(){activeCategory="All";$("search").value="";$("platform").value="all";buildCategories();let saved=GAMES.filter(g=>wishlist.includes(g.id));$("gameGrid").innerHTML=saved.length?saved.map(g=>`<article class="game"><div class="cover" style="background-image:url('${safe(g.image)}')"></div><div class="game-info"><div class="game-meta">${safe(g.genre)} · ${safe(g.platform)}</div><h3>${safe(g.name)}</h3><div class="game-bottom"><strong>${money(g.price)}</strong><button class="btn smallbtn" onclick="openGame('${safe(g.id)}')">View details</button></div></div></article>`).join(""):`<div class="empty"><h3>Your wishlist is empty</h3><p>Tap the heart on a game to save it here.</p></div>`;$("store").scrollIntoView()}
+function openGame(id){let g=GAMES.find(x=>x.id===id);if(!g)return;modalGame=g;$("modalImg").style.backgroundImage=`url('${g.image}')`;$("modalGenre").textContent=g.genre+" · "+g.platform;$("modalTitle").textContent=g.name;$("modalDesc").textContent=g.description+" Official release date: "+new Date(g.releaseDate).toLocaleDateString("en-GB",{day:"2-digit",month:"long",year:"numeric"})+".";$("modalPrice").textContent="COMING SOON";let a=$("modalAction");a.href=g.link||"#";a.textContent=g.status==="Coming Soon"?"Coming soon — 12 Dec 2026":(g.price===0?"Get game ↗":"View game ↗");a.style.pointerEvents=g.status==="Coming Soon"?"none":"auto";a.style.opacity=g.status==="Coming Soon"?".5":"1";$("gameModal").classList.add("open")}
+function closeModal(){$("gameModal").classList.remove("open")}
+function toast(t){$("toast").textContent=t;$("toast").classList.add("show");setTimeout(()=>$("toast").classList.remove("show"),1900)}
+$("year").textContent=new Date().getFullYear();buildCategories();renderGames();
+</script>
+</body>
+</html>
